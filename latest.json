@@ -1,0 +1,19 @@
+{
+  "name": "帧脉 FramePulse",
+  "packageName": "com.hypercore.booster",
+  "versionName": "0.6.3",
+  "versionCode": 9,
+  "minSdk": 26,
+  "channel": "stable",
+  "downloadUrl": "https://github.com/sxylik/FramePulse-Updates/releases/download/v0.6.3/FramePulse.apk",
+  "size": 1464692,
+  "sha256": "7707c49ef691bb682c407044b38060d88af00efc845478a626b1cc1e6f1bb0f3",
+  "signerSha256": "964df8710c7e3ce49af4b6274ec46cd889697e63aa1440cc65fdabd378e29de3",
+  "releaseUrl": "https://github.com/sxylik/FramePulse/releases/tag/v0.6.3",
+  "sourceCommit": "34d744c4319cf38dfa6fac2c8aff9f8e583f95ce",
+  "changelog": [
+    "新增跨机型 CPUFreq、GPU devfreq 和电池接口探测。",
+    "改进默认调度兼容重试与一键还原校验。",
+    "改进 Android 16 帧率采集、悬浮窗模糊与宽度适配。"
+  ]
+}
