@@ -1,19 +1,19 @@
 {
   "name": "帧脉 FramePulse",
   "packageName": "com.hypercore.booster",
-  "versionName": "0.6.3",
-  "versionCode": 9,
+  "versionName": "0.7.1",
+  "versionCode": 14,
   "minSdk": 26,
   "channel": "stable",
-  "downloadUrl": "https://github.com/sxylik/FramePulse-Updates/releases/download/v0.6.3/FramePulse.apk",
-  "size": 1464692,
-  "sha256": "7707c49ef691bb682c407044b38060d88af00efc845478a626b1cc1e6f1bb0f3",
+  "downloadUrl": "https://github.com/sxylik/FramePulse-Updates/releases/download/v0.7.1/FramePulse.apk",
+  "size": 1628532,
+  "sha256": "ce3d7a6350c24cb51eda7d48e2a57cdb2f5b58a1861fd58ec0d3b3a6b6cca8f4",
   "signerSha256": "964df8710c7e3ce49af4b6274ec46cd889697e63aa1440cc65fdabd378e29de3",
-  "releaseUrl": "https://github.com/sxylik/FramePulse/releases/tag/v0.6.3",
-  "sourceCommit": "34d744c4319cf38dfa6fac2c8aff9f8e583f95ce",
+  "releaseUrl": "https://github.com/sxylik/FramePulse/releases/tag/v0.7.1",
+  "sourceCommit": "f29348ed9a100239d88a3a1b609067d178d7f28f",
   "changelog": [
-    "新增跨机型 CPUFreq、GPU devfreq 和电池接口探测。",
-    "改进默认调度兼容重试与一键还原校验。",
-    "改进 Android 16 帧率采集、悬浮窗模糊与宽度适配。"
+    "动态模式支持 CPU 和 GPU 在现有频率上限内联动，减少重载掉帧。",
+    "修正 GPU 使用率瞬时回落造成的提前释放，关键读数中断时跟随系统。",
+    "自 v0.6.3 起新增分项测温、稳帧和省电预设、3D 对照、逐秒图表与 CSV 导出。"
   ]
 }

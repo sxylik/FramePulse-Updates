@@ -4,9 +4,15 @@ Android 游戏帧率监视、对局分析与 CPU / GPU 调度工具。此仓库�
 
 ## [下载最新版 APK](https://github.com/sxylik/FramePulse-Updates/releases/latest/download/FramePulse.apk)
 
-**v0.6.3**　Android 8.0+ · Root · 1.40 MiB · 版本码 9
+**v0.7.1**　Android 8.0+ · Root · 1.55 MiB · 版本码 14
 
-新增「设备适配」，改进旧内核调频识别、还原校验、Android 16 帧率采集与悬浮窗适配。本版已通过单元测试，尚未真机复测。[完整更新日志](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.6.3) · [历史版本](https://github.com/sxylik/FramePulse/releases)
+### 每版解决了什么问题
+
+- [帧脉 v0.7.1 · 动态调度联动 CPU 与 GPU，减少重载掉帧](versions/v0.7.1.md) · [发布页](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.7.1)
+- [帧脉 v0.7.0 · 新增动态调度与逐秒性能报告](versions/v0.7.0.md) · [发布页](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.7.0)
+- [帧脉 v0.6.6 · 加入三分钟 3D 负载测试，支持无游戏对照](versions/v0.6.6.md) · [发布页](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.6.6)
+- [帧脉 v0.6.5 · 拆分三种温度，增加稳帧、省电和基准对比](versions/v0.6.5.md) · [发布页](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.6.5)
+- [帧脉 v0.6.4 · 修复切换调度后温度消失](versions/v0.6.4.md) · [发布页](https://github.com/sxylik/FramePulse-Updates/releases/tag/v0.6.4)
 
 ### 覆盖安装
 
@@ -23,4 +29,4 @@ Android 游戏帧率监视、对局分析与 CPU / GPU 调度工具。此仓库�
 | APK 校验值 | [SHA256SUMS.txt](https://github.com/sxylik/FramePulse-Updates/releases/latest/download/SHA256SUMS.txt) |
 | 版本说明 | [Releases](https://github.com/sxylik/FramePulse-Updates/releases) |
 
-v0.6.3 使用手动更新。外部工具可读取清单，比对包名 `com.hypercore.booster` 和整数 `versionCode`，再使用清单中指定版本的 `downloadUrl`。请核对 APK 的 `sha256` 和原应用签名证书。主仓库的版本号文件与本仓库的固定文件名对应同一份 APK。
+v0.7.1 使用手动更新。外部工具可读取清单，比对包名 `com.hypercore.booster` 和整数 `versionCode`，再使用清单中指定版本的 `downloadUrl`。请核对 APK 的 `sha256` 和原应用签名证书。主仓库的版本号文件与本仓库的固定文件名对应同一份 APK。
